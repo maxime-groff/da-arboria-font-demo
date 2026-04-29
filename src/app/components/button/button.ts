@@ -39,19 +39,20 @@ export type ButtonVariant = 'primary' | 'secondary' | 'ghost';
     }
 
     .btn--primary {
-      background: #e63946;
+      background: var(--color-primary);
       color: #fff;
-      border-color: #e63946;
+      border-color: var(--color-primary);
+      text-transform: uppercase;
 
-      &:hover:not(:disabled) { background: #c1121f; border-color: #c1121f; }
+      &:hover:not(:disabled) { background: var(--color-primary-dark); border-color: var(--color-primary-dark); }
     }
 
     .btn--secondary {
       background: #fff;
-      color: #e63946;
-      border-color: #e63946;
+      color: var(--color-primary);
+      border-color: var(--color-primary);
 
-      &:hover:not(:disabled) { background: #fff5f5; }
+      &:hover:not(:disabled) { background: var(--color-primary-light); }
     }
 
     .btn--ghost {
