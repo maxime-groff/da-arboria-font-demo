@@ -1,0 +1,56 @@
+/* ─── Arboria native (aucun override) ─── */
+@font-face {
+  font-family: 'ArboriaNative';
+  src: url('/fonts/Arboria-Book.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'ArboriaNative';
+  src: url('/fonts/Arboria-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* ─── Arboria corrigée ─── */
+/*
+  UPM = 1000
+  hhea ascent  = 1023  → utilisé par les browsers (USE_TYPO_METRICS = false)
+  sTypoAscender = 823  → 200 unités d'écart = espace fantôme au-dessus
+  Correction : on force les métriques typographiques réelles.
+  ascent-override  = 823 / 1000 = 82.3%
+  descent-override = 177 / 1000 = 17.7%
+  line-gap-override = 0%  (élimine le sTypoLineGap de 200 unités)
+*/
+@font-face {
+  font-family: 'ArboriaFixed';
+  src: url('/fonts/Arboria-Book.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  ascent-override: 82.3%;
+  descent-override: 17.7%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'ArboriaFixed';
+  src: url('/fonts/Arboria-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  ascent-override: 82.3%;
+  descent-override: 17.7%;
+  line-gap-override: 0%;
+}
+
+/* ─── Reset & base ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  font-size: 16px;
+  line-height: 1.5;
+  background: #f5f5f5;
+  color: #1a1a1a;
+}
