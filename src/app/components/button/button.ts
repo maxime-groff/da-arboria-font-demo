@@ -31,6 +31,7 @@ export type ButtonVariant = 'primary' | 'secondary' | 'ghost';
       cursor: pointer;
       transition: background 120ms, border-color 120ms, color 120ms;
       white-space: nowrap;
+      border-radius: 9999px;
 
       &:disabled {
         opacity: 0.4;
