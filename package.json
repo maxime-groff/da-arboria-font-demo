@@ -1,6 +1,6 @@
 {
-  "name": "font-metrics-test",
-  "version": "0.0.0",
+  "name": "da-arboria-font-metrics-showcase",
+  "version": "0.1.0",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
